@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Maithili Thakare | Portfolio</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navigation Bar -->
+<div class="nav-bar">
+  <div class="nav-brand">Maithili</div>
+  <div class="nav-links">
+    <button class="nav-link active" data-section="home">Home</button>
+    <button class="nav-link" data-section="about">About</button>
+    <button class="nav-link" data-section="projects">Projects</button>
+    <button class="nav-link" data-section="skills">Skills</button>
+    <button class="nav-link" data-section="contact">Contact</button>
+  </div>
+</div>
+
+<!-- Main Container -->
+<div class="main-container">
+  
+  <!-- HOME SECTION -->
+  <div id="home-section" class="section active">
+    <div class="home-layout">
+      <div class="home-text">
+        <h1>Hi, I'm <span class="purple-text">Maithili Thakare</span></h1>
+        <p>I build beautiful websites that people love to use. I enjoy coding, designing, and learning.</p>
+        <p>📍 From India </p>
+        <button class="primary-btn" id="contact-btn">Get in touch →</button>
+      </div>
+      <div class="home-photo">
+        <div class="profile-circle" id="photo-trigger">
+          <img id="profile-img" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='50' fill='%23c084fc'/%3E%3Ctext x='50' y='70' font-size='44' text-anchor='middle' fill='white'%3E🌸%3C/text%3E%3C/svg%3E" alt="profile photo">
+        </div>
+        <p class="photo-tip">click photo to add yours</p>
+      </div>
+    </div>
+    
+    <div class="stats-row">
+      <div class="stat-box">
+        <i class="fas fa-code"></i>
+        <h3>3+ Years</h3>
+        <p>Coding Experience</p>
+      </div>
+      <div class="stat-box">
+        <i class="fas fa-folder-open"></i>
+        <h3>15+ Projects</h3>
+        <p>Completed</p>
+      </div>
+      <div class="stat-box">
+        <i class="fas fa-heart"></i>
+        <h3>Always Learning</h3>
+        <p>New Skills Daily</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ABOUT SECTION -->
+  <div id="about-section" class="section">
+    <div class="white-card">
+      <h2><i class="fas fa-user-pen"></i> About Me</h2>
+      <p>Hey there! I'm Maithili Thakare, a passionate web developer who loves creating beautiful and functional websites. I started my coding journey a few years ago and fell in love with turning ideas into reality on the internet.</p>
+      <p>I believe that good design makes people happy. My style is clean, modern, and I absolutely love lavender color (you can tell!). When I'm not coding, you'll find me reading, watching design videos.</p>
+    </div>
+    
+    <div class="white-card">
+      <h2><i class="fas fa-briefcase"></i> Work Experience</h2>
+      <div class="exp-block">
+        <h3>Frontend Developer Intern</h3>
+        <p class="exp-date">Lavender Studio | 2024 - Present</p>
+        <p>Building responsive websites, fixing bugs, collaborating with designers, and learning from experienced developers.</p>
+      </div>
+      <div class="exp-block">
+        <h3>Freelance Web Developer</h3>
+        <p class="exp-date">Self-employed | 2022 - Present</p>
+        <p>Created custom websites for small businesses, artists, and startups. Managed 10+ successful client projects.</p>
+      </div>
+    </div>
+    
+    <div class="white-card">
+      <h2><i class="fas fa-graduation-cap"></i> Education</h2>
+      <p><strong>Bachelor of Computer Science</strong> - Currently pursuing</p>
+      <p>Learning web development, algorithms, and software design.</p>
+    </div>
+  </div>
+
+  <!-- PROJECTS SECTION -->
+  <div id="projects-section" class="section">
+    <div class="white-card">
+      <h2><i class="fas fa-laptop-code"></i> My Projects</h2>
+      <div class="projects-grid" id="projects-container"></div>
+    </div>
+  </div>
+
+  <!-- SKILLS SECTION -->
+  <div id="skills-section" class="section">
+    <div class="white-card">
+      <h2><i class="fas fa-chart-simple"></i> Technical Skills</h2>
+      
+      <div class="skill-block">
+        <div class="skill-label">
+          <span><i class="fab fa-html5"></i> HTML & CSS</span>
+          <span>92%</span>
+        </div>
+        <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 92%"></div></div>
+      </div>
+      
+      <div class="skill-block">
+        <div class="skill-label">
+          <span><i class="fab fa-js"></i> JavaScript</span>
+          <span>85%</span>
+        </div>
+        <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 85%"></div></div>
+      </div>
+      
+      <div class="skill-block">
+        <div class="skill-label">
+          <span><i class="fab fa-python"></i> Python</span>
+          <span>78%</span>
+        </div>
+        <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 78%"></div></div>
+      </div>
+      
+      <div class="skill-block">
+        <div class="skill-label">
+          <span><i class="fab fa-java"></i> Java</span>
+          <span>70%</span>
+        </div>
+        <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 70%"></div></div>
+      </div>
+    </div>
+    
+    <div class="white-card">
+      <h2><i class="fas fa-toolbox"></i> Tools & Technologies</h2>
+      <div class="tools-list" id="tools-container"></div>
+    </div>
+  </div>
+
+  <!-- CONTACT SECTION -->
+  <div id="contact-section" class="section">
+    <div class="white-card">
+      <h2><i class="fas fa-envelope"></i> Contact Me</h2>
+      <p>Have a project in mind? Want to collaborate? Just want to say hi? Fill out the form and I'll get back to you soon!</p>
+      
+      <form id="contact-form">
+        <input type="text" id="user-name" placeholder="Your Name *" class="form-field">
+        <input type="email" id="user-email" placeholder="Your Email *" class="form-field">
+        <input type="text" id="user-subject" placeholder="Subject" class="form-field">
+        <textarea id="user-message" rows="4" placeholder="Your Message *" class="form-field"></textarea>
+        <button type="submit" class="submit-btn">Send Message ✨</button>
+        <div id="form-feedback"></div>
+      </form>
+    </div>
+    
+    <div class="white-card">
+      <h2><i class="fas fa-address-card"></i> Connect With Me</h2>
+      <div class="contact-info">
+        <p><i class="fas fa-envelope"></i> <span id="copy-email" class="copy-text">maithilithakare1113@gmail.com</span> <span class="copy-hint">(click to copy)</span></p>
+        <p><i class="fab fa-github"></i> github.com/maithili</p>
+        <p><i class="fab fa-linkedin"></i> linkedin.com/in/maithili</p>
+        <p><i class="fab fa-instagram"></i> @maithili.design</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <p>© 2025 Maithili Thakare | Made with <i class="fas fa-heart"></i> in India</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+
+
